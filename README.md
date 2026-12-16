@@ -7,9 +7,10 @@
 - Carlos Antonio dos Santos Mello Junior
 - Emanoel Privado Mendes Leal
 - Suene Michelle Miranda dos Santos
+- Emilly Rebeka Barroso Alves
 
 **Automação:**
-- Emilly Rebeka Barroso Alves
+- Suzana dos Reis de Oliveira
 
 ## 🛠️ Ferramenta usada
 Google Sheets
@@ -44,7 +45,7 @@ Comparamos cada faixa horária com a faixa anterior do mesmo local para identifi
 ## ❓ Resposta às 3 perguntas
 
 ### 1. Em qual horário e setor houve mais reclamação?
-A Praça de Alimentação, entre 20h e 22h, concentrou o maior volume de relatos de problema durante os dois dias do festival.
+A **Praça de Alimentação, entre 20h e 22h**, concentrou o maior volume de relatos de problema, com **10 relatos** registrados nesse local e horário.
 
 ### 2. Qual foi o principal motivo das reclamações em cada local?
 - **Bar Central:** Fila
@@ -53,7 +54,7 @@ A Praça de Alimentação, entre 20h e 22h, concentrou o maior volume de relatos
 - **Praça de Alimentação:** Estoque
 
 ### 3. Onde e quando as reclamações coincidem com a queda nas vendas?
-Na **Praça de Alimentação, entre 20h e 22h**, após o pico de vendas registrado às 19h30 (R$ 6.164,03), as vendas caíram para apenas R$ 788,56, uma queda de aproximadamente **-87%**. Esse é o ponto crítico que mais gerou prejuízo.
+Na **Praça de Alimentação, entre 20h e 22h**, após o pico de vendas registrado às 19h30 (R$ 6.164,03), as vendas caíram para apenas R$ 788,56, uma queda de aproximadamente **-87%**. Esse é o ponto crítico que mais gerou prejuízo, pois coincidiu com o maior número de relatos de estoque esgotado, filas gigantes e falhas no sistema de pagamento.
 
 ## 📋 Resumo (Contrato de Saída)
 
@@ -61,15 +62,16 @@ Na **Praça de Alimentação, entre 20h e 22h**, após o pico de vendas registra
 |-------|-------|
 | **ponto_critico** | Praça de Alimentação, 20h - 22h |
 | **principal_motivo** | Estoque |
-| **qtd_relatos_ponto_critico** |  |
+| **qtd_relatos_ponto_critico** | 10 |
 | **variacao_vendas** | -87% |
-| **recomendacoes** | 1) Reforçar o estoque da Praça de Alimentação pelo menos 1 hora antes do pico (antes das 19h), especialmente dos produtos mais procurados. 2) Implementar um sistema de monitoramento em tempo real para acompanhar o nível de estoque durante o evento. 3) Criar um plano de reposição rápida para os itens mais vendidos durante os horários de maior movimento. |
+| **recomendacoes** | 1) Reforçar o estoque da Praça de Alimentação pelo menos 1 hora antes do pico (antes das 19h), especialmente dos produtos mais procurados como arroz de cuxá, camarão, peixe frito e caranguejo. 2) Implementar um sistema de monitoramento em tempo real para acompanhar o nível de estoque durante o evento, com equipes dedicadas à reposição rápida. 3) Realizar testes completos do sistema de pagamento (maquininhas, Pix, pulseira cashless e fichas) no dia anterior ao festival para evitar quedas no horário de maior movimento. |
 
 ## 💡 3 Recomendações para a diretoria
 
-1) **Reforçar o estoque da Praça de Alimentação pelo menos 1 hora antes do pico (antes das 19h)**, especialmente dos produtos mais procurados, pois o estoque acabou justamente no momento em que o público ainda queria comprar.
+1) **Reforçar o estoque da Praça de Alimentação pelo menos 1 hora antes do pico (antes das 19h)**, especialmente dos produtos mais procurados como arroz de cuxá, camarão, peixe frito e caranguejo, pois vários relatos mostram que esses itens acabaram justamente no momento em que o público mais queria comprar.
 
-2) **Implementar um sistema de monitoramento em tempo real para acompanhar o nível de estoque durante o evento**, para que a equipe consiga identificar quando um produto está acabando antes que ele zere completamente.
+2) **Implementar um sistema de monitoramento em tempo real para acompanhar o nível de estoque durante o evento**, com equipes dedicadas exclusivamente à reposição rápida, para que nenhuma barraca fique sem os produtos principais durante o festival.
 
-3) **Criar um plano de reposição rápida para os itens mais vendidos durante os horários de maior movimento**, com equipes dedicadas exclusivamente para reabastecer os pontos de venda durante o festival.
+3) **Realizar testes completos do sistema de pagamento (maquininhas, Pix, pulseira cashless e fichas) no dia anterior ao festival**, pois vários relatos apontam quedas, duplicidade de cobrança e problemas de leitura que fizeram muita gente desistir da compra.
+
 
